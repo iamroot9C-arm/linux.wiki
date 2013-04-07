@@ -1,3 +1,37 @@
+48주차 2013.04.06 / 03명 / 토즈 건대점 / init/main.c - setup_arch:paging_init: bootmem_init: arm_bootmem_init 완료
+
+47주차 2013.03.30 / 04명 / 토즈 강남 2호점 / init/main.c - setup_arch:paging_init: devicemaps_init, kmap_init 완료, bootmem_init 보는 중
+
+46주차 2013.03.23 / 04명 / 토즈 선릉점 / init/main.c - setup_arch:paging_init:devicemaps_init 보는 중
+
+45주차 2013.03.16 / 06명 / 토즈 선릉점 / init/main.c - setup_arch:paging_init:early_trap_init 완료
+
+44주차 2013.03.09 / 06명 / 토즈 삼성점 / init/main.c - setup_arch:paging_init:map_lowmem 완료
+
+43주차 2013.03.02 / 06명 / 토즈 강남 1호점 / init/main.c - setup_arch:paging_init:map_lowmem:create_mapping() 보는 중 - early_alloc까지 분석
+
+42주차 2013.02.23 / 06명 / 토즈 강남타워점 / init/main.c - setup_arch:paging_init:map_lowmem:create_mapping() 보는 중
+
+41주차 2013.02.16 / 08명 / 토즈 강남타워점 / init/main.c - setup_arch:paging_init:build_mem_type_table, prepare_page_table 완료
+
+40주차 2013.02.02 / 05명 / 토즈 신천점 / init/main.c - setup_arch:paging_init:build_mem_type_table() 보는 중
+
+39주차 2013.01.26 / 08명 / 토즈 강남타워점 / init/main.c - setup_arch:arm_memblock_init() 완료
+
+38주차 2013.01.19 / 09명 / 토즈 양재점 / init/main.c - setup_arch:sanity_check_meminfo() 완료, arm_memblock_init() 보는 중
+
+37주차 2013.01.12 / 09명 / 토즈 양재점 / init/main.c - setup_arch:sanity_check_meminfo() 보는 중
+
+36주차 2013.01.05 / 09명 / 토즈 강남타워점 / init/main.c - setup_arch:parse_early_param() 완료. EXPORT_SYMBOL 분석
+
+35주차 2012.12.22 / 06명(+ B조 4명) / 토즈 양재점 / init/main.c - setup_arch:parse_early_param() 보는 중
+
+34주차 2012.12.15 / 05명 / 토즈 양재점 / init/main.c - setup_arch:setup_machine_tags() 보는 중 
+
+33주차 2012.12.08 / 06명 / 토즈 삼성점 / init/main.c - setup_arch:setup_processor() 보는 중
+
+32주차 2012.12.01 / 06명 / 토즈 삼성점 / init/main.c - tick_init 보는 중 (spin_lock, notifier_register)
+
 31주차 2012.11.24 / 05명 / 토즈 선릉점 / init/main.c - cgroup_init_early 완료. tick_init 보는 중
 
 30주차 2012.11.17 / 06명 / 토즈 선릉점 / init/main.c - cgroup_init_early
