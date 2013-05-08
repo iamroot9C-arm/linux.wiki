@@ -1,3 +1,11 @@
+52주차 2013.05.04 / 04명 / 토즈 강남점 / init/main.c - paging_init: free_area_init_core 분석 중
+
+51주차 2013.04.27 / 04명 / 토즈 선릉점 / init/main.c - paging_init: ... free_area_init_node: free_area_init_core 분석 중
+
+50주차 2013.04.20 / 05명 / 토즈 선릉점 / init/main.c - paging_init: ... alloc_node_mem_map 분석
+
+49주차 2013.04.13 / 04명 / 토즈 선릉점 / init/main.c - setup_arch:paging_init: bootmem_init: arm_bootmem_free 보는 중
+
 48주차 2013.04.06 / 03명 / 토즈 건대점 / init/main.c - setup_arch:paging_init: bootmem_init: arm_bootmem_init 완료
 
 47주차 2013.03.30 / 04명 / 토즈 강남 2호점 / init/main.c - setup_arch:paging_init: devicemaps_init, kmap_init 완료, bootmem_init 보는 중
