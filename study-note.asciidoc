@@ -1,3 +1,5 @@
+(2013.05.25 ARM Architecture Seminar 참석)
+
 54주차 2013.05.18 / 04명 / 토즈 강남점 / init/main.c - paging_init: 완료. mdesc->init_early 분석 중
 
 53주차 2013.05.11 / 04명 / 토즈 강남점 / init/main.c - paging_init: bootmem_init 완료
