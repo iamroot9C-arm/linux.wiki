@@ -1,3 +1,5 @@
+[58주차] 2013.06.15 / 04명 / 토즈 강남2호점 / setup_per_cpu_areas: pcpu_embed_first_chunk 분석 중 2
+
 [57주차] 2013.06.08 / 04명 / 토즈 강남2호점 / setup_per_cpu_areas: pcpu_embed_first_chunk 분석 중
 
 [56주차] 2013.06.01 / 04명 / 토즈 홍대점 / 'ARM Architecture Seminar 2차' 참가 후 진행 init/main.c - setup_arch 종료
