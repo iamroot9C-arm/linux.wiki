@@ -1,3 +1,5 @@
+[59주차] 2013.06.22 / 04명 / 토즈 강남2호점 / setup_per_cpu_areas: pcpu_embed_first_chunk 분석 중 3
+
 [58주차] 2013.06.15 / 04명 / 토즈 강남2호점 / setup_per_cpu_areas: pcpu_embed_first_chunk 분석 중 2
 
 [57주차] 2013.06.08 / 04명 / 토즈 강남2호점 / setup_per_cpu_areas: pcpu_embed_first_chunk 분석 중
