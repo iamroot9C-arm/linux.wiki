@@ -1,3 +1,5 @@
+[62주차] 2013.07.13 / 05명 / 토즈 강남2호점 / stop_machine: mutex_lock, mutex_unlock 분석
+
 [61주차] 2013.07.06 / 03명 / 토즈 강남2호점 / build_all_zonelists: stop_machine 분석 중
 
 [60주차] 2013.06.29 / 04명 / 토즈 강남2호점 / setup_per_cpu_areas 완료, build_all_zonelists: nr_free_pagecache_pages
