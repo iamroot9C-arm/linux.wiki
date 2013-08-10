@@ -1,3 +1,5 @@
+[65주차] 2013.08.03 / 04명 / 토즈 강남2호점 / start_kernel: vfs_cache_init_early ~ mm_init 보는 중
+
 [64주차] 2013.07.27 / 03명 / 토즈 강남2호점 / start_kernel: build_all_zonelists ~ pidhash_init까지.
 
 [63주차] 2013.07.20 / 06명 / 토즈 강남2호점 / stop_machine: mutex_unlock 완료. stop_machine 홀드
