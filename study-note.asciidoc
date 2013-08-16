@@ -1,3 +1,5 @@
+[66주차] 2013.08.10 / 04명 / 토즈 강남2호점 / memory관련 리뷰. ~ paging_init:prepare_page_table까지
+
 [65주차] 2013.08.03 / 04명 / 토즈 강남2호점 / start_kernel: vfs_cache_init_early ~ mm_init 보는 중
 
 [64주차] 2013.07.27 / 03명 / 토즈 강남2호점 / start_kernel: build_all_zonelists ~ pidhash_init까지.
