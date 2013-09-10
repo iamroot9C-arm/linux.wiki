@@ -1,3 +1,11 @@
+[70주차] 2013.09.07 / 04명 / 토즈 강남2호점 / mm_init: mem_init 완료, kmem_cache_init 분석 중
+
+[69주차] 2013.08.31 / 03명 / 토즈 강남2호점 / mem_init: free_all_bootmem 완료
+
+[68주차] 2013.08.24 / 04명 / 토즈 강남2호점 / mem_init: free_unused_memmap: …: __free_pages_ok 보는 중
+
+[67주차] 2013.08.17 / 04명 / 토즈 강남2호점 / memory관련 리뷰. create_mapping까지 (다음주 정리 필요) 
+
 [66주차] 2013.08.10 / 04명 / 토즈 강남2호점 / memory관련 리뷰. ~ paging_init:prepare_page_table까지
 
 [65주차] 2013.08.03 / 04명 / 토즈 강남2호점 / start_kernel: vfs_cache_init_early ~ mm_init 보는 중
