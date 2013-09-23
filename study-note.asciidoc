@@ -1,3 +1,7 @@
+[72주차] 2013.09.21 / 04명 / 토즈 강남2호점 / mm_init: __free_one_page 분석완료
+
+[71주차] 2013.09.14 / 03명 / 토즈 강남2호점 / mm_init: kmem_cache_init 분석 중(2)
+
 [70주차] 2013.09.07 / 04명 / 토즈 강남2호점 / mm_init: mem_init 완료, kmem_cache_init 분석 중
 
 [69주차] 2013.08.31 / 03명 / 토즈 강남2호점 / mem_init: free_all_bootmem 완료
