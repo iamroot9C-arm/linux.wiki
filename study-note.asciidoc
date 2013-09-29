@@ -1,3 +1,5 @@
+[73주차] 2013.09.28 / 04명 / 토즈 선릉점 / mm_init: kmem_cache_init: ... get_page_from_freelist 분석 중
+
 [72주차] 2013.09.21 / 04명 / 토즈 강남2호점 / mm_init: __free_one_page 분석완료
 
 [71주차] 2013.09.14 / 03명 / 토즈 강남2호점 / mm_init: kmem_cache_init 분석 중(2)
