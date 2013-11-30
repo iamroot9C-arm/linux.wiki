@@ -1,3 +1,5 @@
+[81주차] 2013.11.23 / 04명 / 토즈 강남타워점 / __alloc_pages_nodemask : __alloc_pages_slowpath 분석 중
+
 [80주차] 2013.11.16 / 04명 / 토즈 강남타워점 / get_page_from_freelist : 분석완료
 
 [79주차] 2013.11.09 / 05명 / 토즈 강남타워점 / kmap_high, kunmap_high : 분석완료
