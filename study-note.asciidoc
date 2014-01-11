@@ -1,3 +1,7 @@
+[86주차] 2014.01.04 / 04명 / 토즈 강남타워점 / shrink_list: lru_add_drain 분석
+
+[85주차] 2013.12.21 / 04명 / 토즈 강남타워점 / shrink_list 분석중
+
 [84주차] 2013.12.14 / 04명 / 토즈 강남타워점 / alloc_pages_nodemask : alloc_pages_slowpath (4)
 
 [83주차] 2013.12.07 / 04명 / 토즈 강남타워점 / alloc_pages_nodemask : alloc_pages_slowpath (3)
