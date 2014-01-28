@@ -1,3 +1,5 @@
+[89주차] 2014.01.25 / 04명 / 토즈 강남타워점 / Understanding Linux Kernel Ch.8 slab 전까지
+
 [88주차] 2014.01.18 / 03명 / 토즈 강남2호점 / shrink_zones 분석완료
 
 [87주차] 2014.01.11 / 03명 / 토즈 강남2호점 / shrink_active_list 분석완료
