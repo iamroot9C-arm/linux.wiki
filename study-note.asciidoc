@@ -1,3 +1,5 @@
+[90주차] 2014.02.08 / 04명 / 토즈 삼성 / kmem_cache_init: kmem_cache_open 분석 중 
+
 [89주차] 2014.01.25 / 04명 / 토즈 강남타워점 / Understanding Linux Kernel Ch.8 slab 전까지
 
 [88주차] 2014.01.18 / 03명 / 토즈 강남2호점 / shrink_zones 분석완료
