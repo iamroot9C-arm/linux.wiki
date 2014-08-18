@@ -1,3 +1,5 @@
+[115주차] 2014.08.16 / 03명 / 토즈 강남타워점 / rcu_init … rcu_do_batch 분석 중
+
 [114주차] 2014.08.09 / 03명 / 토즈 강남타워점 / rcu_init … force_quiescent_state 분석
 
 [113주차] 2014.07.26 / 03명 / 토즈 강남타워점 / rcu_init, rcu_process_callbacks 분석 중 
