@@ -1,3 +1,5 @@
+[119주차] 2014.09.13 / 03명 / 토즈 강남타워점 / init_IRQ: gic_init 분석
+
 [118주차] 2014.09.06 / 02명 / 토즈 강남타워점 / rcu_init, radix_tree_init, early_irq_init 분석
 
 [117주차] 2014.08.30 / 03명 / 토즈 강남타워점 / __call_rcu 분석 완료. rcu_check_callbacks 분석 중 
