@@ -1,3 +1,5 @@
+[120주차] 2014.09.20 / 03명 / 토즈 강남타워점 / init_IRQ, prio_tree_init, init_timers 분석.
+
 [119주차] 2014.09.13 / 03명 / 토즈 강남타워점 / init_IRQ: gic_init 분석
 
 [118주차] 2014.09.06 / 02명 / 토즈 강남타워점 / rcu_init, radix_tree_init, early_irq_init 분석
