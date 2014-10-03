@@ -1,3 +1,5 @@
+[121주차] 2014.09.27 / 03명 / 토즈 강남타워점 / invoke_softirq 분석완료.
+
 [120주차] 2014.09.20 / 03명 / 토즈 강남타워점 / init_IRQ, prio_tree_init, init_timers 분석.
 
 [119주차] 2014.09.13 / 03명 / 토즈 강남타워점 / init_IRQ: gic_init 분석
