@@ -1,3 +1,5 @@
+[132주차] 2014.12.13 / 03명 / 토즈 강남타워점 / timekeeping_init 분석 완료, time_init 분석중 
+
 [131주차] 2014.12.06 / 02명 / 토즈 강남타워점 / hrtimer_run_pending 정리 
 
 [130주차] 2014.11.29 / 03명 / 토즈 강남타워점 / hrtimer_switch_to_hres 분석 완료 
