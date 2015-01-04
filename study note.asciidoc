@@ -1,3 +1,5 @@
+[135주차] 2015.01.03 / 03명 / 토즈 강남타워점 / time_init, profile_init 분석
+
 [134주차] 2014.12.27 / 03명 / 토즈 강남타워점 / system_timer→init ⇒ v2m_timer_init 분석2
 
 [133주차] 2014.12.20 / 03명 / 토즈 강남타워점 / system_timer→init ⇒ v2m_timer_init 분석
