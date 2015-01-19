@@ -1,3 +1,7 @@
+[137주차] 2015.01.17 / 03명 / 토즈 강남타워점 / thread_info 분석 및 secondary_data 추적
+
+[136주차] 2015.01.10 / 03명 / 토즈 강남타워점 / lruvec, per_cpu_pageset 리뷰 
+
 [135주차] 2015.01.03 / 03명 / 토즈 강남타워점 / time_init, profile_init 분석
 
 [134주차] 2014.12.27 / 03명 / 토즈 강남타워점 / system_timer→init ⇒ v2m_timer_init 분석2
