@@ -1,6 +1,10 @@
+[139주차] 2015.01.31 / 03명 / 토즈 강남타워점 / pidmap_init 분석 중
+
+[138주차] 2015.01.24 / 02명 / 토즈 강남타워점 / console_init ~ calibrate_delay 분석 중 
+
 [137주차] 2015.01.17 / 03명 / 토즈 강남타워점 / thread_info 분석 및 secondary_data 추적
 
-[136주차] 2015.01.10 / 03명 / 토즈 강남타워점 / lruvec, per_cpu_pageset 리뷰 
+[136주차] 2015.01.10 / 03명 / 토즈 강남점 / lruvec, per_cpu_pageset 리뷰 
 
 [135주차] 2015.01.03 / 03명 / 토즈 강남타워점 / time_init, profile_init 분석
 
