@@ -1,3 +1,5 @@
+[145주차] 2015.03.14 / 02명 / 토즈 강남타워점 / sysfs_get_inode: iget_locked 분석 중
+
 [144주차] 2015.03.07 / 03명 / 토즈 대학로점 /mnt_init: sysfs_init 분석 중
 
 [143주차] 2015.02.28 / 03명 / 토즈 강남타워점 / vfs_caches_init: bdev_cache_init 분석 중
