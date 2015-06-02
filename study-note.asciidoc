@@ -1,3 +1,17 @@
+[156주차] 2015.05.30 / 03명 / 토즈 강남타워점 / kthread_init: set_cpus_allowed_ptr 분석 완료.
+
+[155주차] 2015.05.23 / 03명 / 토즈 강남타워점 / kthread_init: set_cpus_allowed_ptr 분석중
+
+[154주차] 2015.05.16 / 03명 / 토즈 강남타워점 / proc_root_init 분석 완료.
+
+[153주차] 2015.05.09 / 01명 / 토즈 강남타워점 / proc_root_init: proc_sys_init 분석 중
+
+[152주차] 2015.05.02 / 03명 / 토즈 강남타워점 / vfs_caches_init 분석 완료.
+
+[151주차] 2015.04.25 / 03명 / 토즈 강남타워점 / mnt_init: init_rootfs 분석 완료
+
+[150주차] 2015.04.18 / 03명 / 토즈 강남타워점 / kobject_create_and_add 분석완료 
+
 [149주차] 2015.04.11 / 03명 / 토즈 강남타워점 / sysfs_init 분석 완료
 
 [148주차] 2015.04.04 / 02명 / 토즈 강남타워점 / sysfs_mount 분석 완료
