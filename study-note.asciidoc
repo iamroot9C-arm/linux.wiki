@@ -1,3 +1,7 @@
+[158주차] 2015.06.13 / 04명 / 토즈 강남타워점 / smp_prepare_cpus 분석 완료.
+
+[157주차] 2015.06.06 / 03명 / 토즈 강남타워점 / smp_prepare_cpus 분석 중
+
 [156주차] 2015.05.30 / 03명 / 토즈 강남타워점 / kthread_init: set_cpus_allowed_ptr 분석 완료.
 
 [155주차] 2015.05.23 / 03명 / 토즈 강남타워점 / kthread_init: set_cpus_allowed_ptr 분석중
