@@ -1,4 +1,4 @@
-[174주차] 2015.10.17 / 04명 / 토즈 강남타워점 / core_initcall 분석 완료.
+[174주차] 2015.10.17 / 04명 / 토즈 강남점 / core_initcall 분석 완료.
 
 [173주차] 2015.10.10 / 03명 / 토즈 강남타워점 / v6_userpage_init ~ random32_init 분석
 
@@ -8,7 +8,7 @@
 
 [170주차] 2015.09.12 / 03명 / 토즈 강남타워점 / driver_init 분석 완료
 
-[169주차] 2015.09.05 / 04명 / 토즈 강남타워점 / driver_init: platform_bus_init: 분석 중
+[169주차] 2015.09.05 / 04명 / 토즈 선릉점 / driver_init: platform_bus_init: 분석 중
 
 [168주차] 2015.08.29 / 04명 / 토즈 강남타워점 / driver_init: platform_bus_init 분석 중
 
