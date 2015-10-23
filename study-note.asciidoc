@@ -1,3 +1,25 @@
+[174주차] 2015.10.17 / 04명 / 토즈 강남타워점 / core_initcall 분석 완료.
+
+[173주차] 2015.10.10 / 03명 / 토즈 강남타워점 / v6_userpage_init ~ random32_init 분석
+
+[172주차] 2015.10.03 / 03명 / 토즈 강남타워점 / ptrace_break_init 분석 완료.
+
+[171주차] 2015.09.19 / 03명 / 토즈 강남타워점 / ptrace_break_init() 분석 중
+
+[170주차] 2015.09.12 / 03명 / 토즈 강남타워점 / driver_init 분석 완료
+
+[169주차] 2015.09.05 / 04명 / 토즈 강남타워점 / driver_init: platform_bus_init: 분석 중
+
+[168주차] 2015.08.29 / 04명 / 토즈 강남타워점 / driver_init: platform_bus_init 분석 중
+
+[167주차] 2015.08.22 / 04명 / 토즈 강남타워점 / kernel_init: smp_init, sched_init_smp 분석
+
+[166주차] 2015.08.15 / 03명 / 토즈 강남타워점 / init_sched_domains 분석 중
+
+[165주차] 2015.08.08 / 04명 / 토즈 강남타워점 / smp_init 분석 완료
+
+[164주차] 2015.08.01 / 04명 / 토즈 강남타워점 / smp_init, secondary_start_kernel 분석 중.
+
 [163주차] 2015.07.25 / 04명 / 토즈 강남타워점 / init_workqueues 분석 완료.
 
 [162주차] 2015.07.11 / 04명 / 토즈 강남타워점 / init_workqueues 분석 중.
