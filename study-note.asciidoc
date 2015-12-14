@@ -1,3 +1,17 @@
+[181주차] 2015.12.12 / 03명 / 토즈 강남타워점 / clocksource_done_booting 분석 완료.
+
+[180주차] 2015.11.28 / 03명 / 토즈 강남타워점 / alignment_init 분석, clocksource_done_booting 분석중
+
+[179주차] 2015.11.21 / 02명 / 토즈 강남타워점 / initcall level3: gate_vma_init ~ pl_011_init 분석
+
+[178주차] 2015.11.14 / 03명 / 토즈 강남타워점 / initcall 2: amba_init ~ __initcall_wakeup_sources_debugfs_init2
+
+[177주차] 2015.11.07 / 03명 / 토즈 강남타워점 / kobject_uevent_init 분석완료.
+
+[176주차] 2015.10.31 / 03명 / 토즈 강남타워점 / core_initcall: netlink_proto_init 분석완료.
+
+[175주차] 2015.10.24 / 03명 / 토즈 강남타워점 / postcore_initcall: bdi_class_init 분석중
+
 [174주차] 2015.10.17 / 04명 / 토즈 강남점 / core_initcall 분석 완료.
 
 [173주차] 2015.10.10 / 03명 / 토즈 강남타워점 / v6_userpage_init ~ random32_init 분석
