@@ -1,3 +1,23 @@
+[191주차] 2016.02.20 / 03명 / 모임공간 힐 / rest_init: cpu_idle 분석 중
+
+[190주차] 2016.02.13 / 03명 / 모임공간 힐 / kthreadd 분석 완료
+
+[189주차] 2016.02.06 / 03명 / 토즈 강남타워점 / kernel_init 분석 완료, kthreadd 분석 중
+
+[188주차] 2016.01.30 / 03명 / 토즈 강남타워점 / init_post: run_init_process 분석 중
+
+[187주차] 2016.01.23 / 03명 / 토즈 강남타워점 / kernel_init: prepare_namespace 분석완료
+
+[186주차] 2016.01.16 / 03명 / 토즈 강남타워점 / init_posix_timers, init_posix_cpu_timers 분석
+
+[185주차] 2016.01.09 / 03명 / 토즈 강남타워점 / init_posix_timers 분석
+
+[184주차] 2016.01.02 / 03명 / 토즈 강남타워점 / populate_rootfs 분석.
+
+[183주차] 2015.12.26 / 03명 / 토즈 강남타워점 / parse_args 분석.
+
+[182주차] 2015.12.19 / 03명 / 토즈 강남타워점 / fs_initcall: anon_inode_init 분석.
+
 [181주차] 2015.12.12 / 03명 / 토즈 강남타워점 / clocksource_done_booting 분석 완료.
 
 [180주차] 2015.11.28 / 03명 / 토즈 강남타워점 / alignment_init 분석, clocksource_done_booting 분석중
